@@ -4,8 +4,7 @@
   box-sizing: border-box;
 }
 
-html,
-body {
+html, body {
   height: 100%;
   width: 100%;
 }
@@ -16,12 +15,27 @@ main {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  gap: 50px;
-  background-color: black;
+  gap: 30px;
+  position: relative;
+  background-color: transparent;
 }
-main section.wraper {
-  height: 300px;
-  width: 300px;
+
+/* Background Image */
+#bg-img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+/* Wrapper Card */
+section.wraper {
+  height: 35vw;
+  width: 35vw;
   background-color: green;
   align-items: center;
   justify-content: center;
@@ -30,26 +44,42 @@ main section.wraper {
   gap: 60px;
   border: 2px solid white;
   border-radius: 10px;
+  margin: 10px;
+  z-index: 1;
 }
-main section.wraper .fields {
+
+/* Team Name */
+section.wraper h1 {
+  font-size: 40px;
+  background-color: white;
+  padding: 20px 15px;
+  text-align: center;
+}
+
+/* Captain + Year Row */
+section.wraper .fields {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
-  width: 100%; /* make sure container is wide enough */
+  width: 100%;
 }
-main section.wraper .fields h3 {
-  height: 70px;
-  width: 70px;
+
+section.wraper .fields h3 {
+  padding: 20px 35px;
   background-color: black;
   color: white;
   text-align: center;
   font-size: 15px;
 }
-main button {
+
+/* Button */
+button {
   padding: 10px 20px;
   color: white;
   background-color: red;
+  z-index: 1;
 }
-main button:active {
+
+button:active {
   scale: 1.2;
-}/*# sourceMappingURL=style.css.map */
+}
